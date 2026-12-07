@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">رَتِّل</string>
+    <string name="app_tagline">بالقرآن نرتقي… وبالإتقان نمضي</string>
+    <string name="center_name">مركز الجليل الأعلى</string>
+    <string name="cd_rattil_logo">شعار رَتِّل</string>
+    <string name="cd_hero_art">زخرفة إسلامية لمركز رَتِّل</string>
+    <string name="cd_toggle_password">إظهار أو إخفاء كلمة المرور</string>
+    <string name="cd_back">رجوع</string>
+    <string name="cd_refresh">تحديث البيانات</string>
+    <string name="cd_logout">تسجيل الخروج</string>
+    <string name="cd_server_settings">إعدادات الخادم</string>
+</resources>
